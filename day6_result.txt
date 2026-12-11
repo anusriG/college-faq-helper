@@ -1,0 +1,17 @@
+DAY 6 - MACHINE LEARNING
+
+Project: Pen and Book Classification
+
+Training:
+Pen - 30 images
+Book - 30 images
+
+Testing:
+Total pictures - 10
+Correct predictions - 10
+Wrong predictions - 0
+Accuracy - 100%
+
+Result:
+The model successfully classified
+Pen and Book images.
