@@ -1,47 +1,89 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>College FAQ Helper</title>
 
     <link rel="stylesheet"
           href="{{ url_for('static', filename='style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
 </head>
 
 <body>
 
-    <main class="container">
+<div class="container">
 
-        <h1>College FAQ Helper</h1>
+    <div class="cap">🎓</div>
 
-        <form method="POST">
+    <h1>🌸 College FAQ Helper 🌸</h1>
 
-            <label for="question">Your question</label>
+    <p class="subtitle">Your Smart College Assistance</p>
 
-            <input
-                type="text"
-                id="question"
-                name="question"
-                placeholder="Enter your question..."
-                value="{{ question }}"
-                required
-            >
+    <form method="POST">
 
-            <button type="submit">Ask</button>
+        <label>Your Question</label>
 
-        </form>
+        <input
+            type="text"
+            name="question"
+            placeholder="Ask anything about your college..."
+            required
+        >
 
-        {% if question %}
-        <section class="reply">
-            <p>You asked: {{ question }}</p>
-        </section>
-        {% endif %}
+        <!-- Flower Image Button -->
+        <button type="submit" class="flower-button"
+                aria-label="Submit question">
 
-    </main>
+            <svg width="65" height="65" viewBox="0 0 100 100"
+                 xmlns="http://www.w3.org/2000/svg">
+
+                <path d="M48 64 Q35 80 25 75 Q30 62 48 58"
+                      fill="#39B86A"/>
+
+                <path d="M52 64 Q67 80 78 69 Q70 59 52 58"
+                      fill="#55C878"/>
+
+                <g fill="#FF79B5">
+                    <ellipse cx="50" cy="25" rx="12" ry="19"/>
+                    <ellipse cx="50" cy="75" rx="12" ry="19"/>
+                    <ellipse cx="25" cy="50" rx="19" ry="12"/>
+                    <ellipse cx="75" cy="50" rx="19" ry="12"/>
+                    <ellipse cx="32" cy="32" rx="12" ry="17"
+                             transform="rotate(-45 32 32)"/>
+                    <ellipse cx="68" cy="32" rx="12" ry="17"
+                             transform="rotate(45 68 32)"/>
+                    <ellipse cx="32" cy="68" rx="12" ry="17"
+                             transform="rotate(45 32 68)"/>
+                    <ellipse cx="68" cy="68" rx="12" ry="17"
+                             transform="rotate(-45 68 68)"/>
+                </g>
+
+                <circle cx="50" cy="50" r="12" fill="#FFD84D"/>
+            </svg>
+
+        </button>
+
+    </form>
+
+    {% if question %}
+    <div class="answer-box">
+
+        <h2>🌸 Your Answer</h2>
+
+        <p>You asked: {{ question }}</p>
+
+    </div>
+    {% endif %}
+
+    <footer>
+        College FAQ Helper | Student Support System
+    </footer>
+
+</div>
 
 </body>
 </html>
